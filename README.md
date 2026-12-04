@@ -103,7 +103,8 @@ Repositorio del módulo de programación de DAW
 | [OrdenarPositivosYNegativos.java](/Tema7/ordenarPositivosYNegativos.java) | Programa que muestra un array con números positivos y negativos en orden ascendente |
 | [BuscarNumero.java](/Tema7/buscarNumero.java) | Programa que busca un número dentro de un array de 20 números |
 | [CadenaInversa.java](/Tema7/cadenaInversa.java) | Programa que muestra en orden inverso una cadena dentro de array |
-| [Vocales.java](/Tema7/vocales.java) | Programa que muestre cuantas vocales tiene una cadena dentro de un array |
+| [Vocales.java](/Tema7/vocales.java) | Programa que muestra cuantas vocales tiene una cadena dentro de un array |
+| [Mayusculas.java](/Tema7/mayusculas.java) | Programa que muestra cuantas mayusculas tiene una cadena dentro de un array |
 ## Tema 8-Matrices Multidimensionales
 | Ejercicio | Descripción |
 | --------- | ----------- |
