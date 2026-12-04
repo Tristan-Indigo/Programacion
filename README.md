@@ -102,7 +102,7 @@ Repositorio del módulo de programación de DAW
 | [MultiplicacionArrayV2.java](/Tema7/multiplicacionArrayV2.java) | Programa que guarda 5 números en un array, guarda la multiplicación de esos números por 2 en otro array y muestra su resultado ordenada ascendentemente en otro array |
 | [OrdenarPositivosYNegativos.java](/Tema7/ordenarPositivosYNegativos.java) | Programa que muestra un array con números positivos y negativos en orden ascendente |
 | [BuscarNumero.java](/Tema7/buscarNumero.java) | Programa que busca un número dentro de un array de 20 números |
-| [CadenaInversa.java](/Tema7/cadenaInversa.java) | Programa que muestra una cadena dentro de array al reves |
+| [CadenaInversa.java](/Tema7/cadenaInversa.java) | Programa que muestra en orden inverso una cadena dentro de array |
 ## Tema 8-Matrices Multidimensionales
 | Ejercicio | Descripción |
 | --------- | ----------- |
