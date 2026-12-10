@@ -105,6 +105,10 @@ Repositorio del módulo de programación de DAW
 | [CadenaInversa.java](/Tema7/cadenaInversa.java) | Programa que muestra en orden inverso una cadena dentro de array |
 | [Vocales.java](/Tema7/vocales.java) | Programa que muestra cuantas vocales tiene una cadena dentro de un array |
 | [Mayusculas.java](/Tema7/mayusculas.java) | Programa que muestra cuantas mayusculas tiene una cadena dentro de un array |
+## Proyecto primer trimestre
+| Ejercicio | Descripción |
+| --------- | ----------- |
+| N/A | Programa que simula la reserva de butacas de una sala de cine mediante un array (no terminado) |
 ## Tema 8-Matrices Multidimensionales
 | Ejercicio | Descripción |
 | --------- | ----------- |
