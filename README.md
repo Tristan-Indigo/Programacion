@@ -108,7 +108,7 @@ Repositorio del módulo de programación de DAW
 ## Proyecto primer trimestre
 | Ejercicio | Descripción |
 | --------- | ----------- |
-| N/A | Programa que simula la reserva de butacas de una sala de cine mediante un array (no terminado) |
+| [GestorReservasCine.java](/Proyecto_primer_trimestre/gestorReservasCine.java) | Programa que simula la reserva de butacas de una sala de cine mediante un array (no terminado) |
 ## Tema 8-Matrices Multidimensionales
 | Ejercicio | Descripción |
 | --------- | ----------- |
