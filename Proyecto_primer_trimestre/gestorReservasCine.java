@@ -3,27 +3,36 @@ public class gestorReservasCine {
     //Pondre que el numero de butacas es 20 (se puede cambiar) y pondre el scanner fuera de los metodos para ahorrar lineas
     static final int MAXBUTACAS = 20;
     static Scanner sc = new Scanner(System.in);
+    static boolean inicializado = false;
     public static void main(String[] args) {
         int contar = 0, disponibles = 0;
         int butacas[] = new int[MAXBUTACAS];
         System.out.println("Bienvenido a la reserva de butacas");
-        disponibles = plazasRandom(butacas, contar, disponibles);
-        menu(butacas, disponibles);
+        disponibles = plazas(butacas, contar, disponibles);
+        menu(butacas, disponibles, contar);
     }
-    //Inicializar la ocupacion de la sala
-    public static int plazasRandom (int[] butacas, int contar, int disponibles) {
-        if (contar < MAXBUTACAS) {
-            for (contar = 0; contar < MAXBUTACAS; contar++) {
+    //Inicializar y modificar la ocupacion de la sala
+    public static int plazas (int[] butacas, int contar, int disponibles) {
+        for (contar = 0; contar < MAXBUTACAS; contar++) {
+            //Inicializar la ocupacion de la sala si no se ha hecho anteriormente
+            if (inicializado == false) {
                 butacas[contar] = (int)(Math.random() * 2);
                 if (butacas[contar] == 0) {
                     disponibles++;
                 }
             }
+            //Modificar la ocupacion de la sala
+            else {
+                if (butacas[contar] == 2) {
+                    disponibles--;
+                }
+            }
         }
+        inicializado = true;
         return disponibles;
     }
     //Menu de las reservas del cine
-    public static void menu (int[] butacas, int disponibles) {
+    public static void menu (int[] butacas, int disponibles, int contar) {
         int eleccionMenu = 0, eleccionReserva = 0;
         boolean salir = false, reservado = false;
         while (salir == false) {
@@ -35,7 +44,7 @@ public class gestorReservasCine {
                 case 1: System.out.println("| Hay " + MAXBUTACAS + " butacas en total |");
                     break;
                 //Mostrar plazas disponibles
-                case 2: System.out.println("| Hay " + disponibles + " butacas disponibles |");
+                case 2: System.out.println("| Hay " + plazas(butacas, contar, disponibles) + " butacas disponibles |");
                     break;
                 //Reservar butaca
                 case 3:
@@ -100,12 +109,13 @@ public class gestorReservasCine {
     public static void ocupacion (int[] butacas, int eleccion) {
         for (int contar = 0; contar < MAXBUTACAS; contar++) {
             if (butacas[contar] == 0) {
-                System.out.println("Numero " + (contar + 1) +": Disponible");
+                System.out.print("| Numero " + (contar + 1) +": Disponible ");
             } else if (butacas[contar] == 1) {
-                System.out.println("Numero " + (contar + 1) + ": Ocupada");
+                System.out.print("| Numero " + (contar + 1) + ": Ocupada ");
             } else {
-                System.out.println("Numero " + (contar + 1) + ": Reservada (por ti)");
+                System.out.print("| Numero " + (contar + 1) + ": Reservada (por ti) ");
             }
         }
+        System.out.print("|");
     }
 }
