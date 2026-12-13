@@ -1,6 +1,6 @@
 import java.util.Scanner;
 public class gestorReservasCine {
-    //Pondre que el numero de butacas es 20 (se puede cambiar) y pondre el scanner fuera de los metodos para ahorrar lineas
+    //Pondre que el numero de butacas es 20 (se puede cambiar) y alguans variables globales para ahorrar lineas
     static final int MAXBUTACAS = 20;
     static Scanner sc = new Scanner(System.in);
     static boolean inicializado = false;
@@ -103,19 +103,17 @@ public class gestorReservasCine {
                 return eleccion;
             }
         }
-        
     }
     //Consultar la ocupacion de la sala (0 = disponible | 1 = ocupada | 2 = reservadas por el "jugador/usuario")
     public static void ocupacion (int[] butacas, int eleccion) {
         for (int contar = 0; contar < MAXBUTACAS; contar++) {
             if (butacas[contar] == 0) {
-                System.out.print("| Numero " + (contar + 1) +": Disponible ");
+                System.out.println("| Numero " + (contar + 1) +": Disponible\t\t|");
             } else if (butacas[contar] == 1) {
-                System.out.print("| Numero " + (contar + 1) + ": Ocupada ");
+                System.out.println("| Numero " + (contar + 1) + ": Ocupada\t\t|");
             } else {
-                System.out.print("| Numero " + (contar + 1) + ": Reservada (por ti) ");
+                System.out.println("| Numero " + (contar + 1) + ": Reservada (por ti)\t|");
             }
         }
-        System.out.print("|");
     }
 }
