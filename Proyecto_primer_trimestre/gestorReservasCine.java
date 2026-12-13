@@ -11,7 +11,7 @@ public class gestorReservasCine {
         disponibles = plazas(butacas, contar, disponibles);
         menu(butacas, disponibles, contar);
     }
-    //Inicializar y modificar la ocupacion de la sala
+    //Inicializar y modificar la ocupacion de la sala (0 = disponible | 1 = ocupada)
     public static int plazas (int[] butacas, int contar, int disponibles) {
         for (contar = 0; contar < MAXBUTACAS; contar++) {
             //Inicializar la ocupacion de la sala si no se ha hecho anteriormente
@@ -79,7 +79,7 @@ public class gestorReservasCine {
             }
         }
     }
-    //Reservar butaca
+    //Reservar butaca (2 = reservadas por el "jugador/usuario")
     public static int reservar (int[] butacas, int eleccion) {
         boolean error = false;
         System.out.print("¿Cual butaca deseas reservar?\nElección: ");
