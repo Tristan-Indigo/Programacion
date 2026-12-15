@@ -1,6 +1,6 @@
 import java.util.Scanner;
 public class gestorReservasCine {
-    //Pondre que el numero de butacas es 20 (se puede cambiar) y alguans variables globales para ahorrar lineas
+    //Pondre que el numero de butacas es 20 (se puede cambiar) y algunas variables globales para ahorrar lineas
     static final int MAXBUTACAS = 20;
     static Scanner sc = new Scanner(System.in);
     static boolean inicializado = false;
