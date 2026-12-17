@@ -113,7 +113,7 @@ Repositorio del módulo de programación de DAW
 | Ejercicio | Descripción |
 | --------- | ----------- |
 | N/A | N/A |
-## Tema 9-Objetos y clases
+## Tema 9-Objetos y Clases
 | Ejercicio | Descripción |
 | --------- | ----------- |
 | [Cuenta.java](/Tema9/Cuenta.java) | Clase cuenta con el titular de la cuenta, la cantidad de la cuenta, ingresar dinero en la cuenta y retirar dinero en la cuenta |
