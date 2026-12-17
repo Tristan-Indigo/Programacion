@@ -1,8 +1,6 @@
 # Programación
 Repositorio del módulo de programación de DAW
-
 ## Tema 1-Introducción a las computadoras, a los programas y Java
-
 | Ejercicio | Descripción |
 | --------- | ----------- |
 | [Welcome.java](/Tema1/welcome.java) | Primer programa de java. Muestra un mensaje de bienvenida |
@@ -12,9 +10,7 @@ Repositorio del módulo de programación de DAW
 | [Ejercicio3.java](/Tema1/Ejercicio3.java) | Quinto programa de java. Mostramos nuestro nombre, dirección y numero de teléfono por pantalla |
 | [Ejercicio4.java](/Tema1/Ejercicio4.java) | Sexto programa de java. Mostramos 10 palabras en inglés junto a su correspondiente traducción al castellano |
 | [Ejercicio5.java](/Tema1/Ejercicio5.java) | Séptimo programa de java. Mostramos el horario de clase |
-
 ## Tema 2-Programacion Elemental
-
 | Ejercicio | Descripción |
 | --------- | ----------- |
 | [CalculaMinutos.java](/Tema2/calculaMinutos.java) | Programa para calcular los minutos |
@@ -105,14 +101,14 @@ Repositorio del módulo de programación de DAW
 | [CadenaInversa.java](/Tema7/cadenaInversa.java) | Programa que muestra en orden inverso una cadena dentro de array |
 | [Vocales.java](/Tema7/vocales.java) | Programa que muestra cuantas vocales tiene una cadena dentro de un array |
 | [Mayusculas.java](/Tema7/mayusculas.java) | Programa que muestra cuantas mayusculas tiene una cadena dentro de un array |
-## Proyecto primer trimestre
-| Ejercicio | Descripción |
-| --------- | ----------- |
-| [GestorReservasCine.java](/Proyecto_primer_trimestre/gestorReservasCine.java) | Programa que simula la reserva de butacas de una sala de cine mediante un array |
 ## Tema 8-Matrices Multidimensionales
 | Ejercicio | Descripción |
 | --------- | ----------- |
 | N/A | N/A |
+## Proyecto primer trimestre
+| Ejercicio | Descripción |
+| --------- | ----------- |
+| [GestorReservasCine.java](/Proyecto_primer_trimestre/gestorReservasCine.java) | Programa que simula la reserva de butacas de una sala de cine mediante un array |
 ## Tema 9-Objetos y Clases
 | Ejercicio | Descripción |
 | --------- | ----------- |
