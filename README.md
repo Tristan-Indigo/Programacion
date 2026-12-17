@@ -1,7 +1,7 @@
 # Programación
 Repositorio del módulo de programación de DAW
 
-## TEMA1-Introducción a las computadoras, a los programas y Java
+## Tema 1-Introducción a las computadoras, a los programas y Java
 
 | Ejercicio | Descripción |
 | --------- | ----------- |
@@ -13,7 +13,7 @@ Repositorio del módulo de programación de DAW
 | [Ejercicio4.java](/Tema1/Ejercicio4.java) | Sexto programa de java. Mostramos 10 palabras en inglés junto a su correspondiente traducción al castellano |
 | [Ejercicio5.java](/Tema1/Ejercicio5.java) | Séptimo programa de java. Mostramos el horario de clase |
 
-## TEMA2-Programacion Elemental
+## Tema 2-Programacion Elemental
 
 | Ejercicio | Descripción |
 | --------- | ----------- |
@@ -29,7 +29,7 @@ Repositorio del módulo de programación de DAW
 | --------- | ----------- |
 | [Actividad1.java](/Tema3/Evaluar_expresiones/Actividad1.java) | Declarar varias expresiones |
 | [Actividad2.java](/Tema3/Evaluar_expresiones/Actividad2.java) | Declarar varias expresiones |
-## TEMA3-Selecciones
+## Tema 3-Selecciones
 | Ejercicio | Descripción |
 | --------- | ----------- |
 | [SumaAleatoria.java](/Tema3/sumaAleatoria.java) | Programa para calcular la suma de 2 números aleatorios |
@@ -116,6 +116,8 @@ Repositorio del módulo de programación de DAW
 ## Tema 9-???
 | Ejercicio | Descripción |
 | --------- | ----------- |
+| [Cuenta.java](/Tema9/Cuenta.java) | Clase cuenta |
+| [TestCuenta.java](/Tema9/testCuenta.java) | Programa que usa la clase cuenta |
 | N/A | N/A |
 ## Tema 10-???
 | Ejercicio | Descripción |
