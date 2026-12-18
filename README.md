@@ -114,6 +114,8 @@ Repositorio del módulo de programación de DAW
 | --------- | ----------- |
 | [Cuenta.java](/Tema9/Cuenta.java) | Clase cuenta con el titular de la cuenta, la cantidad de la cuenta, ingresar dinero en la cuenta y retirar dinero en la cuenta |
 | [TestCuenta.java](/Tema9/testCuenta.java) | Programa que usa la clase cuenta |
+| [Contador.java](/Tema9/Contador.java) | Clase contador con opciones de incrementar y decrementar el numero del contador |
+| [TestContador.java](/Tema9/testContador.java) | Programa que usa la clase contador |
 ## Tema 10-???
 | Ejercicio | Descripción |
 | --------- | ----------- |
