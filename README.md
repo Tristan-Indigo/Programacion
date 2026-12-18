@@ -116,6 +116,8 @@ Repositorio del módulo de programación de DAW
 | [TestCuenta.java](/Tema9/testCuenta.java) | Programa que usa la clase cuenta |
 | [Contador.java](/Tema9/Contador.java) | Clase contador con opciones de incrementar y decrementar el numero del contador |
 | [TestContador.java](/Tema9/testContador.java) | Programa que usa la clase contador |
+| [Libro.java](/Tema9/Libro.java) | Clase libro con el préstamo, la devolución y mostrar la información de las variables del objeto (no terminado) |
+| [TestLibro.java](/Tema9/testLibro.java) | Programa que usa la clase libro (no terminado) |
 ## Tema 10-???
 | Ejercicio | Descripción |
 | --------- | ----------- |
