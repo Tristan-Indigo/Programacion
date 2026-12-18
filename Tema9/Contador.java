@@ -1,27 +1,27 @@
 public class Contador {
-    int cantidad;
+    int numero;
     //Constructor por defecto
     Contador() {
-        cantidad = 0;
+        numero = 0;
     }
     //Constructor con parametros
     Contador(int c) {
-        cantidad = c;
+        numero = c;
     }
     //Metodo setContador
     void setContador(int c) {
-        cantidad = c;
+        numero = c;
     }
     //Metodo getContador
     int getContador() {
-        return cantidad;
+        return numero;
     }
     //Incrementar el contador
     void incrementar(int i) {
-        cantidad += i;
+        numero += i;
     }
     //Decrementar el contador
     void decrementar(int d) {
-        cantidad -= d;
+        numero -= d;
     }
 }
