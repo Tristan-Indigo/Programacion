@@ -32,7 +32,7 @@ public class Cuenta {
         cantidad += i;
     }
     //Retirar
-    void retirar (double r) {
+    void retirar(double r) {
         cantidad -= r;
     }
 }

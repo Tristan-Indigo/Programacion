@@ -8,6 +8,8 @@ public class testCuenta {
         c1.setTitular("Juan");
         c1.ingresar(200);
         System.out.println("El titular de la cuenta c1 es " + c1.getTitular() + ", su saldo es = " + c1.getCantidad());
+        //Cambiamos retiramos 30 euros de c2
+        c2.retirar(30);
         System.out.println("El titular de la cuenta c2 es " + c2.getTitular() + ", su saldo es = " + c2.getCantidad());
     }
 }
